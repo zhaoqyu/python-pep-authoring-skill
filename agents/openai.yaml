@@ -1,0 +1,4 @@
+interface:
+  display_name: "Python PEP Authoring"
+  short_description: "Draft and review official Python PEPs"
+  default_prompt: "Use $python-pep-authoring to draft or review this Python PEP against the official python/peps rules."
